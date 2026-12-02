@@ -24,12 +24,13 @@ export type Database = {
           payer: string
           place: string
           source: string
-          split: Json
+          split: NonNullable<Json>
           stop_id: string | null
           time: string
           trip_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           amount: number
           created_at?: string
@@ -39,7 +40,7 @@ export type Database = {
           payer: string
           place?: string
           source?: string
-          split?: Json
+          split?: NonNullable<Json>
           stop_id?: string | null
           time: string
           trip_id: string
@@ -54,7 +55,7 @@ export type Database = {
           payer?: string
           place?: string
           source?: string
-          split?: Json
+          split?: NonNullable<Json>
           stop_id?: string | null
           time?: string
           trip_id?: string
@@ -87,6 +88,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           accuracy_m?: number | null
           expires_at: string
@@ -133,6 +135,7 @@ export type Database = {
           time: string
           trip_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           day: number
@@ -176,6 +179,7 @@ export type Database = {
           display_name: string
           id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           display_name: string
@@ -201,6 +205,7 @@ export type Database = {
           trip_id: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           day: number
@@ -244,6 +249,7 @@ export type Database = {
           id: string
           trip_id: string
         }
+        ComputedFields: never
         Insert: {
           code: string
           created_at?: string
@@ -284,6 +290,7 @@ export type Database = {
           trip_id: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           role?: string
@@ -324,6 +331,7 @@ export type Database = {
           planned_budget: number | null
           start_date: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           created_by: string
